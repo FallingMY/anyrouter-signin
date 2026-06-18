@@ -17,7 +17,7 @@
 
 ### Overview
 
-AnyRouter is a VPN/proxy service provider. This tool automatically performs daily sign-in to collect free traffic rewards.
+AnyRouter is a LLM service provider. This tool automatically performs daily sign-in to collect free traffic rewards.
 
 Features:
 - **Cross-platform** — Works on Linux, macOS, and Windows (via WSL or native Python)
@@ -82,7 +82,7 @@ This tool is provided for **educational purposes only**. Users are solely respon
 
 ### 概述
 
-AnyRouter 是一个 VPN/代理服务提供商。该工具自动执行每日签到以获取免费流量奖励。
+AnyRouter 是一个大语言模型服务提供商。该工具自动执行每日签到以获取免费流量奖励。
 
 功能特点：
 - **跨平台** — 支持 Linux、macOS 和 Windows（WSL 或原生 Python）
